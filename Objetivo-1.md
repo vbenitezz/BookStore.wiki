@@ -6,7 +6,7 @@ El objetivo consistió en desplegar la aplicación monolítica BookStore en dos 
 
 * **Capa 2 – Base de datos (bookstore-db):** Contiene un servicio MySQL 8 aislado en una instancia EC2 independiente.
 
-Adicionalmente, se configuró un dominio propio (bookstore-monolith.duckdns.org), un certificado SSL, y se implementó NGINX para servir la aplicación de forma segura bajo HTTPS.
+Adicionalmente, se configuró un dominio propio (_bookstore-monolith.duckdns.org_), un certificado SSL, y se implementó NGINX para servir la aplicación de forma segura bajo HTTPS.
 
 ## Evidencias del despliegue
 ### Evidencia 1. Instancias EC2 en AWS:
