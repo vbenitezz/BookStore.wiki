@@ -17,10 +17,12 @@ Adicionalmente, se configuró un dominio propio (bookstore-monolith.duckdns.org)
 
 ### Evidencia 2. Contenedor Docker activo en la instancia de la aplicación:
 **Descripción:** Comando ejecutado (docker ps) en la VM de la aplicación (bookstore-app) mostrando el contenedor Flask corriendo dentro de Docker en el puerto 8000.
+    
 <img width="1307" height="52" alt="image" src="https://github.com/user-attachments/assets/7caf47e2-f771-472f-8ffb-3e379efea9c0" />
 
 ### Evidencia 3. Contenedor Docker activo en la instancia de base de datos:
 **Descripción:** Comando ejecutado (docker ps) en la VM de la base de datos (bookstore-db) donde se observa el servicio MySQL 8 ejecutándose en Docker.
+    
 <img width="1365" height="68" alt="image" src="https://github.com/user-attachments/assets/0fff2295-3e58-48ec-8abc-3bd386c7cd95" />
 
 ### Evidencia 4. NGINX
