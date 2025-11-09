@@ -7,9 +7,9 @@
 
 | Nº | Objetivo | Enlace |
 |----|-----------|--------|
-| 1 | **Despliegue monolítico en AWS** | [Ver Objetivo 1](Objetivo-1) |
+| 1 | **Despliegue monolítico** | [Ver Objetivo 1](Objetivo-1) |
 | 2 | **Escalamiento en la nube** | [Ver Objetivo 2](Objetivo-2) |
-| 3 | **Descomposición a microservicios** | [Ver Objetivo 3](Objetivo-3) |
-| 4 | **Orquestación con contenedores** | [Ver Objetivo 4](Objetivo-4) |
+| 3 | **Clúster de Kubernetes** | [Ver Objetivo 3](Objetivo-3) |
+| 4 | **Microservicios** | [Ver Objetivo 4](Objetivo-4) |
 
 
