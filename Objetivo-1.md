@@ -27,13 +27,18 @@ Adicionalmente, se configuró un dominio propio (bookstore-monolith.duckdns.org)
 
 ### Evidencia 4. NGINX
 **Descripción:** Verificación del estado de NGINX dentro de la instancia bookstore-app, confirmando que está activo y ejecutándose.
+    
 <img width="675" height="64" alt="image" src="https://github.com/user-attachments/assets/3f43983d-978d-4c4d-bce4-46c9591a7ce6" />
 
 ### Evidencia 5. Certificado SSL
 **Descripción:** Certificado autofirmado creado con OpenSSL y configurado en NGINX.
+    
 **Desde consola:**
+    
 <img width="998" height="84" alt="image" src="https://github.com/user-attachments/assets/0b881936-f138-4448-a2b4-1fb151706195" />
+    
 **Desde el navegador:**
+    
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/61b53d59-0475-41a2-9ae7-56a122a3528f" />
 
 
