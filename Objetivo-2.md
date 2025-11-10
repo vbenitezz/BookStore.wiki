@@ -29,44 +29,6 @@ BookStore es una aplicación web que permite a los usuarios navegar por un catá
 
 ---
 
-## ARQUITECTURA DE LA SOLUCIÓN
-
-### Diagrama de arquitectura
-
-```
-                         INTERNET
-                            ↓
-              ┌─────────────────────────┐
-              │ Application Load        │
-              │ Balancer (ALB)          │
-              │ Puerto 80               │
-              └─────────────────────────┘
-                            ↓
-        ┌───────────────────┴───────────────────┐
-        ↓                                       ↓
-┌──────────────────┐                 ┌──────────────────┐
-│ EC2 Instance     │                 │ EC2 Instance     │
-│ us-east-1a       │                 │ us-east-1b       │
-│ - NGINX          │                 │ - NGINX          │
-│ - Gunicorn       │                 │ - Gunicorn       │
-│ - Flask App      │                 │ - Flask App      │
-└──────────────────┘                 └──────────────────┘
-        │                                       │
-        └───────────────────┬───────────────────┘
-                            ↓
-        ┌───────────────────────────────────────┐
-        │                                       │
-        ↓                                       ↓
-┌──────────────────┐                 ┌──────────────────┐
-│ RDS MySQL        │                 │ EFS              │
-│ Multi-AZ         │                 │ Shared Storage   │
-│ (Primary +       │                 │ /mnt/efs/uploads │
-│  Standby)        │                 │                  │
-└──────────────────┘                 └──────────────────┘
-```
-
----
-
 ## COMPONENTES DE LA INFRAESTRUCTURA
 
 ### 1. Application Load Balancer (ALB)
