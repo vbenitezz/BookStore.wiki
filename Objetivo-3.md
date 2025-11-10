@@ -8,13 +8,13 @@
 - Todas las escrituras (insertar, actualizar, borrar) van siempre al RDS — así evitamos inconsistencias.
 - Las lecturas usan el RDS o sus réplicas de lectura.
 
-### Lo que desplegamos (resumen fácil)
+### Lo que desplegamos
 - Microservicios: Frontend, Auth, Catalog y Store — cada uno con al menos 2 réplicas para que no haya caídas por un solo pod.
 - Mensajería: RabbitMQ para las comunicaciones asíncronas entre servicios.
 - Base de datos: RDS 
 - Almacenamiento compartido: EFS montado en los pods que lo necesitan.
 
-### Pasos principales que seguimos (resumen rápido)
+### Pasos principales que seguimos
 1. Creamos la red y el clúster en AWS (VPC, subredes, EKS).
 2. Provisionamos RDS MySQL (Multi‑AZ) y su réplica de lectura.
 3. Instalamos el driver de EFS en Kubernetes y configuramos los volúmenes compartidos.
@@ -57,5 +57,10 @@ En el video mostramos pruebas sencillas y reproducibles para verificar que todo 
 
 	Qué observar: Kubernetes crea un nuevo pod para mantener el número deseado de réplicas; la app sigue disponible.
 
-Estas pruebas se grabaron paso a paso en el video.
+**Estas pruebas se grabaron paso a paso en el video.**
 
+## Algunas evidencias
+<img width="1911" height="834" alt="Captura de pantalla 2025-11-02 103718" src="https://github.com/user-attachments/assets/098cd73a-0b93-4d8a-b9bc-8ced63c5a039" />
+<img width="1914" height="651" alt="Captura de pantalla 2025-11-02 105411" src="https://github.com/user-attachments/assets/064112d5-87ca-40b8-b7f4-faf59f1618d7" />
+<img width="1916" height="346" alt="Captura de pantalla 2025-11-03 193045" src="https://github.com/user-attachments/assets/8ee8df4c-6982-4ede-a2a0-6c64f65c3aa0" />
+<img width="1919" height="646" alt="Captura de pantalla 2025-11-03 193035" src="https://github.com/user-attachments/assets/f5d725aa-97ec-42fe-bf60-5efce229a89c" />
