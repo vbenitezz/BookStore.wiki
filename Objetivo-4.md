@@ -16,6 +16,9 @@
 ---
 
 ## Resumen Ejecutivo
+### Enlace al repositorio del proyecto en microservicios 
+
+https://github.com/jalopezg4/Top.Tel-P2
 
 ### Descripción del Proyecto
 BookStore es una aplicación de comercio electrónico migrada desde una arquitectura monolítica a microservicios. El sistema permite la gestión de libros, autenticación de usuarios, y procesamiento de compras con pago y entrega.
